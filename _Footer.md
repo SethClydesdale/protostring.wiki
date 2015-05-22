@@ -1,0 +1,1 @@
+> [Home](https://github.com/SethClydesdale/protostring/wiki) • [ProtoString](https://github.com/SethClydesdale/protostring) • Created by [Seth Clydesdale](https://twitter.com/sethc1995)
