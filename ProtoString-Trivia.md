@@ -6,8 +6,6 @@ Originally I was writing two methods for converting characters to their hexadeci
 
 ## The name
 
-The name ProtoString derived from the addition of prototype methods.
+To start, the first name of the file was ``stringy.js``, and was later changed to ``protostring.js``. ProtoString derived from the addition of prototype methods in JavaScript.
 
 > **String**.**proto**type.newMethod >>> ProtoString
-
-*Prototype methods for the String object*
