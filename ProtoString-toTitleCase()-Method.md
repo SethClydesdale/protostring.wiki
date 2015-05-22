@@ -2,6 +2,7 @@
 
 ### Demonstration
 
+Example of converting book and movie names to title case.
 ```javascript
 'the wizard of oz'.toTitleCase(); // returns 'The Wizard of Oz'
 'war of the worlds'.toTitleCase(); // returns 'War of the Worlds'
