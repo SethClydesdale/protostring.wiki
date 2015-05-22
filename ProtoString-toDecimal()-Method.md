@@ -16,3 +16,6 @@ The toDecimal() method is used to encode all characters in a string as its Decim
 ```javascript
 String.toDecimal();
 ```
+
+### Information
+You can find the source for the old conversion methods [here](https://github.com/SethClydesdale/protostring/blob/master/archive/old-conversion-methods.js).
