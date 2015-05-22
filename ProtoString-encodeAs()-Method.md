@@ -1,3 +1,5 @@
+[<< Back to Conversion Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Conversion-Methods)
+
 ### Demonstration
 
 Basic example of encoding a string of text with ProtoString.
