@@ -4,4 +4,4 @@ The methods here are remakes of existing methods provided natively in modern bro
 
 | Method | Definition |
 | :----- | :--------- |
-| [protoTrim()](#inprogress) | Trims whitespace from both sides of a string, or a specific side if specified. |
+| [protoTrim()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-protoTrim%28%29-Method) | Trims whitespace from both sides of a string, or a specific side if specified. |
