@@ -1,5 +1,3 @@
-# ProtoString encodeAs() Method
-
 ### Demonstration
 
 Basic example of encoding a string of text with ProtoString.
