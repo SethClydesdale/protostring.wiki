@@ -5,6 +5,6 @@
 #### ProtoString Methods
 - [Conversion](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Conversion-Methods)
 - [Case Manipulation](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Case-Manipulation-Methods)
-- DOM Nodes
+- [DOM Nodes](https://github.com/SethClydesdale/protostring/wiki/ProtoString-DOM-Node-Methods)
 - Polyfill
 - Miscellaneous
