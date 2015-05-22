@@ -1,0 +1,11 @@
+## How it came to be
+
+Originally I was writing two methods for converting characters to their hexadecimal counterpart and back, for personal use, because I couldn't find any that matched what I wanted. Shortly after finishing them, I figured I would share it for those looking for something similar. I quickly wrote four other methods(mirror, protoTrim, toNode, toTextNode) to go with it, so it wouldn't be completely bare when I pushed it to my repository. I had so much fun, that I began writing more methods, ranging from conversion, case manipulation, and more.
+
+## The name
+
+The name ProtoString derived from the addition of prototype methods.
+
+> **String**.**proto**type.newMethod >>> ProtoString
+
+*Prototype methods for the String object*
