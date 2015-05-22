@@ -7,4 +7,4 @@
 - [Case Manipulation](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Case-Manipulation-Methods)
 - [DOM Nodes](https://github.com/SethClydesdale/protostring/wiki/ProtoString-DOM-Node-Methods)
 - [Polyfill](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Polyfill-Methods)
-- Miscellaneous
+- [Miscellaneous](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Miscellaneous-Methods)
