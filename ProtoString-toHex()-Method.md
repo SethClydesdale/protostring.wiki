@@ -9,7 +9,7 @@ Basic example of encoding each character in a string of text as its Hexadecimal 
 
 ### Definition
 
-The toHex() method is used to encode all characters in a string as its Hexadecimal counterpart. This method was dropped, so it's recommended to use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead.
+The toHex() method was used to encode all characters in a string as its Hexadecimal counterpart. This method was dropped, so it's recommended to use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead.
 
 ### Syntax
 
