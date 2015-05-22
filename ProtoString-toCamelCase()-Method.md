@@ -2,6 +2,7 @@
 
 ### Demonstration
 
+Converting the case of a string to camel case.
 ```javascript
 'To camel case'.toCamelCase(); // returns 'toCamelCase'
 ```
