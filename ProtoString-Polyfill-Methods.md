@@ -1,4 +1,4 @@
-The methods here are remakes of existing methods provided natively in modern browsers. They can be used as fillers for bad-apple browsers, or as a complete overwrite if you love how our Polyfillers work.
+The methods provided here are remakes of existing methods provided natively in modern browsers. They can be used as fillers for bad-apple browsers, or as a complete overwrite if you love how our Polyfillers work.
 
 ### Polyfill Methods
 
