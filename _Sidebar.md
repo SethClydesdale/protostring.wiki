@@ -1,7 +1,7 @@
 #### ProtoString Main
 - [Home](https://github.com/SethClydesdale/protostring/wiki)
 - Usage
-- [Trivia](https://github.com/SethClydesdale/protostring/wiki/Trivia)
+- [Trivia](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Trivia)
 
 #### ProtoString Methods
 - [Conversion](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Conversion-Methods)
