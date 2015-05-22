@@ -16,3 +16,6 @@ The fromDecimal() method is used to decode all decimal encoded characters in a s
 ```javascript
 String.fromDecimal();
 ```
+
+### Information
+You can find the source for the old conversion methods [here](https://github.com/SethClydesdale/protostring/blob/master/archive/old-conversion-methods.js).
