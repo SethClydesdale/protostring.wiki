@@ -1,4 +1,4 @@
-#### Main
+#### ProtoString Main
 - [Home](https://github.com/SethClydesdale/protostring/wiki)
 
 #### ProtoString Methods
