@@ -1,5 +1,6 @@
 Originally ProtoString offered 4 conversion types, each with 2 methods to convert to and from the encoding type. This was changed shortly after the addition of the fourth conversion type, as it was starting to become bulky and redundant. Two separate methods were introduced to handle all 4 conversion types; 1 for encoding and 1 for decoding. Consult the reference below for information on the current and previous conversion methods.
 
+### Conversion Methods
 | Method | Definition |
 | :---------- | :---------- |
 | [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) | Encodes a string of text as Decimal, Hex, Binary, or HTML entity numbers. |
