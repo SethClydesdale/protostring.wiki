@@ -7,15 +7,3 @@ ProtoString is a small project started for practice by [Seth Clydesdale](https:/
 ## Why ProtoString ?
 
 The project is still in the early stages, adding new methods and updating existing ones almost daily. If you're looking for a specific method, such as conversion or case manipulation, you can take and use one of those specific snippets from the source, without everything else. Now, if you really like the methods offered by ProtoString, you're free to use the [minifed](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.min.js) or [development](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.js) version on your website !
-
-## How it came to be
-
-Originally I was writing two methods for converting characters to their hexadecimal counterpart and back, for personal use. Shortly after finishing them, I figured I would share it for those looking for something similar. I quickly wrote four other methods(mirror, protoTrim, toNode, toTextNode) to go with it, so it wouldn't be completely bare when I pushed it to my repository. I had so much fun, that I began writing more methods, ranging from conversion, case manipulation, and more.
-
-## The name
-
-The name ProtoString derived from the addition of prototype methods.
-
-> **String**.**proto**type.newMethod >>> ProtoString
-
-*Prototype methods for the String object*
