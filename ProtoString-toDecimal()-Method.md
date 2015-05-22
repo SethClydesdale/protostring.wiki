@@ -9,7 +9,7 @@ Basic example of encoding each character in a string of text as its Decimal coun
 
 ### Definition
 
-The toDecimal() method is used to encode all characters in a string as its Decimal counterpart. This method was dropped, so it's recommended to use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead.
+The toDecimal() method was used to encode all characters in a string as its Decimal counterpart. This method was dropped, so it's recommended to use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead.
 
 ### Syntax
 
