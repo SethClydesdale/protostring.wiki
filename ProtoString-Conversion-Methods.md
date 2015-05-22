@@ -10,5 +10,5 @@ Originally ProtoString offered 4 conversion types, each with 2 methods to conver
 | [fromhex()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromHex%28%29-Method) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
 | [toBinary()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toBinary%28%29-Method) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
 | [fromBinary()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromBinary%28%29-Method) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
-| [toEntity()](#inprogress) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
-| [fromEntity()](#inprogress) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
+| [toEntity()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toEntity%28%29-Method) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
+| [fromEntity()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromEntity%28%29-Method) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
