@@ -3,12 +3,12 @@ Originally ProtoString offered 4 conversion types, each with 2 methods to conver
 | Method | Definition |
 | :---------- | :---------- |
 | [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) | Encodes a string of text as Decimal, Hex, Binary, or HTML entity numbers. |
-| [decodeAs()](#inprogress) | Decodes a string of text that has been encoded as Decimal, Hex, Binary, or HTML entity numbers. |
+| [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) | Decodes a string of text that has been encoded as Decimal, Hex, Binary, or HTML entity numbers. |
 | [toDecimal()](#inprogress) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
-| [fromDecimal()](#inprogress) | *Dropped, use [decodeAs()](#inprogress) instead* |
+| [fromDecimal()](#inprogress) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
 | [toHex()](#inprogress) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
-| [fromhex()](#inprogress) | *Dropped, use [decodeAs()](#inprogress) instead* |
+| [fromhex()](#inprogress) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
 | [toBinary()](#inprogress) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
-| [fromBinary()](#inprogress) | *Dropped, use [decodeAs()](#inprogress) instead* |
+| [fromBinary()](#inprogress) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
 | [toEntity()](#inprogress) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
-| [fromEntity()](#inprogress) | *Dropped, use [decodeAs()](#inprogress) instead* |
+| [fromEntity()](#inprogress) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
