@@ -3,7 +3,7 @@ The case manipulation methods are used for manipulating the case of characters i
 ### Case Manipulation Methods
 
 | Method | Definition |
-| ------ | ---------- |
+| :----- | :--------- |
 | [capitalize()](#inprogress) | In development |
 | [toTitleCase()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toTitleCase%28%29-Method) | Capitalizes all the words of a string, except subsets, so that it can be used as a title.  |
 | [toCamelCase()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toCamelCase%28%29-Method) | Capitalizes each word in a string, except for the first, and removes whitespace. |
