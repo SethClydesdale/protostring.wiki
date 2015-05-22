@@ -1,15 +1,22 @@
-Originally ProtoString offered 4 conversion types, each with 2 methods to convert to and from the encoding type. This was changed shortly after the addition of the fourth conversion type, as it was starting to become bulky and redundant. Two separate methods were introduced to handle all 4 conversion types; 1 for encoding and 1 for decoding. Consult the table below for information on the current and previous conversion methods.
+The conversion methods allow you to encode the characters in a string as their character code counterpart. A decoding method is also provided, so that you can decode encoded strings of text.
 
 ### Conversion Methods
 | Method | Definition |
 | :---------- | :---------- |
 | [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) | Encodes a string of text as Decimal, Hex, Binary, or HTML entity numbers. |
 | [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) | Decodes a string of text that has been encoded as Decimal, Hex, Binary, or HTML entity numbers. |
-| [toDecimal()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toDecimal%28%29-Method) | (*Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead*) Encodes all characters in a string as their Decimal counterpart. |
-| [fromDecimal()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromDecimal%28%29-Method) | (*Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead*) Decodes all characters in a string that have been encoded as Decimal. |
-| [toHex()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toHex%28%29-Method) | (*Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead*) Encodes all characters in a string as their Hexadecimal counterpart. |
-| [fromhex()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromHex%28%29-Method) | (*Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead*) Decodes all characters in a string that have been encoded as Hexaecimal. |
-| [toBinary()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toBinary%28%29-Method) | (*Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead*) Encodes all characters in a string as their Binary counterpart. |
-| [fromBinary()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromBinary%28%29-Method) | (*Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead*) Decodes all characters in a string that have been encoded as Binary. |
-| [toEntity()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toEntity%28%29-Method) | (*Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead*) Encodes all characters in a string as an HTML entity number. |
-| [fromEntity()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromEntity%28%29-Method) | (*Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead*) Decodes all characters in a string that have been encoded as an HTML entity number. |
+
+
+### Dropped Conversion Methods
+The following methods are no longer available in the main ``protostring.js`` file. They are however, still available via the [archive](https://github.com/SethClydesdale/protostring/tree/master/archive), but it's recommended that you use the [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) and [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) methods instead.
+
+| Method | Definition |
+| :---------- | :---------- |
+| [toDecimal()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toDecimal%28%29-Method) | Encodes all characters in a string as their Decimal counterpart. |
+| [fromDecimal()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromDecimal%28%29-Method) | Decodes all characters in a string that have been encoded as Decimal. |
+| [toHex()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toHex%28%29-Method) | Encodes all characters in a string as their Hexadecimal counterpart. |
+| [fromhex()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromHex%28%29-Method) | Decodes all characters in a string that have been encoded as Hexaecimal. |
+| [toBinary()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toBinary%28%29-Method) | Encodes all characters in a string as their Binary counterpart. |
+| [fromBinary()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromBinary%28%29-Method) | Decodes all characters in a string that have been encoded as Binary. |
+| [toEntity()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toEntity%28%29-Method) | Encodes all characters in a string as an HTML entity number. |
+| [fromEntity()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromEntity%28%29-Method) | Decodes all characters in a string that have been encoded as an HTML entity number. |
