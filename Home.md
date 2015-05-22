@@ -6,4 +6,6 @@ ProtoString is a small project started for practice by [Seth Clydesdale](https:/
 
 ## Why ProtoString ?
 
-The project is still in the early stages, adding new methods and updating existing ones almost daily. If you're looking for a specific method, such as conversion or case manipulation, you can take and use one of those specific snippets from the source, without everything else. Now, if you really like the methods offered by ProtoString, you're free to use the [minifed](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.min.js) or [development](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.js) version on your website !
+ProtoString is a library of methods for the String object, so if you need to manipulate strings, but can't find a native method that does what you need, ProtoString can hook you up ! Note however, that the project is still in the early stages of development, adding new methods and updating existing ones almost daily. So, things will be constantly changing over time, with new additions and updates.
+
+You're free to take and use any of the snippets from the source, without everything else. If you really like the methods offered by ProtoString, you're free to use the [minifed](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.min.js) or [development](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.js) version on your website !
