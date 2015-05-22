@@ -6,8 +6,8 @@ Originally ProtoString offered 4 conversion types, each with 2 methods to conver
 | [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) | Decodes a string of text that has been encoded as Decimal, Hex, Binary, or HTML entity numbers. |
 | [toDecimal()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toDecimal%28%29-Method) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
 | [fromDecimal()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromDecimal%28%29-Method) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
-| [toHex()](#inprogress) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
-| [fromhex()](#inprogress) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
+| [toHex()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toHex%28%29-Method) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
+| [fromhex()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromHex%28%29-Method) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
 | [toBinary()](#inprogress) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
 | [fromBinary()](#inprogress) | *Dropped, use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead* |
 | [toEntity()](#inprogress) | *Dropped, use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead* |
