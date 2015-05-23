@@ -17,7 +17,7 @@ Basic example of decoding an encoded string of text with ProtoString.
 '&#38;&#36;&#9829;&#9830;&#9827;'.decodeAs('entity'); // returns '&$♥♦♣'
 ```
 
-### Definition
+### Description
 
 The decodeAs() method is used to decode all the encoded characters in a string from one of the following types.
 - Decimal
@@ -33,6 +33,6 @@ String.decodeAs(type);
 
 ### Parameters
 
-| Parameter | Definition |
+| Parameter | Description |
 | :--------- | :---------- |
 | **type** | A string value which determines the decoding method. Possible values are : *decimal*, *hex*, *binary*, and *entity*. Defaults to decimal conversion if left undefined. |
