@@ -2,7 +2,7 @@
 
 ### Example
 
-Encoding a string of text as four different types with ProtoString.
+Encoding a text string as four different types with ProtoString.
 ```javascript
 /*** DECIMAL CONVERSION ***/
 'Hello'.encodeAs('decimal'); // returns '72 101 108 108 111'
