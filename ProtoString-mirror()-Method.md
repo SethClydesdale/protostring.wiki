@@ -1,16 +1,22 @@
 [<< Back to Miscellaneous Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Miscellaneous-Methods)
 
-### Demonstration
+### Examples
 
-Mirroring and unmirroring text.
+Mirroring text and unmirroring mirrored text.
 ```javascript
-'backwards master'.mirror(); // returns 'retsam sdrawkcab'
-'retsam sdrawkcab'.mirror(); // returns 'backwards master'
+'writing backwards is fun'.mirror(); // returns 'nuf si sdrawkcab gnitirw'
+'nuf si sdrawkcab gnitirw'.mirror(); // returns 'writing backwards is fun'
 ```
 
-### Definition
+Mirroring a smile reveals a frown, and mirroring a frown reveals a smile.
+```javascript
+':)'.mirror(); // returns '):'
+'):'.mirror(); // returns ':)'
+```
 
-Mirrors a string of text so that it displays backwards. You can use the method again on a mirrored string, to unmirror the text, so that it's readable to non-backwards-reading-humans.
+### Description
+
+Mirrors a text string so that it displays backwards. You can use the method again on a mirrored string, to unmirror the text, so that it's readable to non-backwards-reading-humans.
 
 ### Syntax
 
