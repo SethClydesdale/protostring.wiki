@@ -1,6 +1,6 @@
 #### ProtoString Main
 - [Home](https://github.com/SethClydesdale/protostring/wiki)
-- Usage
+- [Usage](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Usage)
 - [Trivia](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Trivia)
 
 #### ProtoString Methods
