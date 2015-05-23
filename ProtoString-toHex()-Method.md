@@ -2,7 +2,7 @@
 
 ### Example
 
-Encoding each character in a string of text as its Hexadecimal counterpart.
+Encoding each character in a text string as its Hexadecimal counterpart.
 ```javascript
 'Hello'.toHex(); // returns '48 65 6c 6c 6f'
 ```
