@@ -1,3 +1,5 @@
+[<< Back to ProtoString Method Reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods)
+
 The case manipulation methods are used for manipulating the case of characters in a string. They have a similar function to the native ``toUpperCase`` and ``toLowerCase`` methods. Consult the table below for more information on the case manipulation methods available in ProtoString.
 
 ### Case Manipulation Methods
