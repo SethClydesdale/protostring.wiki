@@ -1,13 +1,13 @@
 [<< Back to Conversion Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Conversion-Methods)
 
-### Demonstration
+### Example
 
-Basic example of encoding each character in a string of text as an HTML entity number.
+Encoding each character in a text string as an HTML entity number.
 ```javascript
 '&$♥♠♣'.toEntity(); // returns '&#38;&#36;&#9829;&#9824;&#9827;'
 ```
 
-### Definition
+### Description
 
 The toEntity() method was used to encode all characters in a string as an HTML entity number. This method was dropped, so it's recommended to use [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) instead.
 
