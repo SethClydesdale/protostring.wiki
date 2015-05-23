@@ -1,13 +1,13 @@
 [<< Back to Conversion Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Conversion-Methods)
 
-### Demonstration
+### Example
 
-Basic example of decoding a text string that had its characters encoded as HTML entity numbers.
+Decoding HTML entity numbers into a whole character.
 ```javascript
 '&#38;&#36;&#9829;&#9824;&#9827;'.fromEntity(); // returns '&$♥♠♣'
 ```
 
-### Definition
+### Description
 
 The fromEntity() method was used to decode all HTML entity numbers in a string. This method was dropped, so it's recommended to use [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) instead.
 
