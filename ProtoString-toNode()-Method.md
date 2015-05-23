@@ -21,7 +21,7 @@ document.body.appendChild(str);
 
 ### Description
 
-The ``toNode`` method converts a String of text into a DOM Node, with the text set as the innerHTML content. The method can be used to quickly apply a string of text to a Node for addition to the DOM.
+The ``toNode`` method converts a text string into a DOM Node, with the text set as the innerHTML content. The method can be used to quickly apply a text string to a Node for addition to the DOM.
 
 ### Syntax
 
