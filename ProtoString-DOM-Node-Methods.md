@@ -6,7 +6,7 @@ The DOM Node methods are used to convert a String into a Node object, with the S
 
 | Method | Description |
 | :----- | :--------- |
-| [cleanId()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-cleanId%28%29-Method) | Cleans a string of text so that it can be used in the id or href attribute of an element. |
+| [cleanId()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-cleanId%28%29-Method) | Cleans a text string so that it can be used in the id or href attribute of an element. |
 | [toAnchor()](#inprogress) | In development |
-| [toNode()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toNode%28%29-Method) | Converts a string of text into an HTML element, with the string being the innerHTML content. |
-| [toTextNode()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toTextNode%28%29-Method) | Converts a string of text into a text node. |
+| [toNode()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toNode%28%29-Method) | Converts a text string into an HTML element, with the string being the innerHTML content. |
+| [toTextNode()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toTextNode%28%29-Method) | Converts a text string into a text node. |
