@@ -1,8 +1,8 @@
 [<< Back to Polyfill Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Polyfill-Methods)
 
-### Demonstration
+### Example
 
-Trimming a string of whitespace on numerous sides.
+Trimming a string of whitespace on both sides, as well as a specific one when specified.
 ```javascript
 var str = '    Hello world !    ';
 
@@ -16,7 +16,7 @@ str.protoTrim('left'); // returns 'Hello world !    '
 str.protoTrim('right'); // returns '    Hello world !'
 ```
 
-### Definition
+### Description
 
 The ``protoTrim`` method can be used as a polyfiller for the native ``trim``, ``trimLeft``, and ``trimRight`` methods. It's used to trim white space on a specific side, or both sides of a string.
 
@@ -28,6 +28,6 @@ String.protoTrim(param);
 
 ### Parameters
 
-| Parameter | Definition |
+| Parameter | Description |
 | :--------- | :---------- |
 | **param** | A string which determines the side of the string to be trimmed. Possible values are ``left`` and ``right``. Trims both sides of the string if left undefined. |
