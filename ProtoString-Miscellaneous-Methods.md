@@ -6,5 +6,5 @@ The methods provided here do useful and unusual jobs. Anything that doesn't belo
 
 | Method | Description |
 | :----- | :--------- |
-| [mirror()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-mirror%28%29-Method) | Mirrors a string of text so that it displays backwards and vice versa. |
 | [charRange()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-charRange%28%29-Method) | Produces a range of characters specified between a start and end point. |
+| [mirror()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-mirror%28%29-Method) | Mirrors a string of text so that it displays backwards and vice versa. |
