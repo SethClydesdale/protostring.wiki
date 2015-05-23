@@ -1,5 +1,5 @@
 #### [ProtoString Main](https://github.com/SethClydesdale/protostring/wiki)
-- [Usage](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Usage)
+- [Installation](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Installation)
 - [Trivia](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Trivia)
 
 #### [ProtoString Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods)
