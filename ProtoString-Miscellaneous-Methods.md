@@ -1,3 +1,5 @@
+[<< Back to ProtoString Method Reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods)
+
 The methods provided here do useful and unusual jobs. Anything that doesn't belong to the other categories ends up here. Consult the table below for more information on these methods.
 
 ### Miscellaneous Methods
