@@ -1,6 +1,6 @@
 [<< Back to DOM Node Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-DOM-Node-Methods)
 
-### Demonstration
+### Examples
 
 The text can be converted and appended to an element as much as you want, if the node is not assigned to a variable.
 ```javascript
@@ -19,7 +19,7 @@ str.style.color = 'red';
 document.body.appendChild(str);
 ```
 
-### Definition
+### Description
 
 The ``toNode`` method converts a String of text into a DOM Node, with the text set as the innerHTML content. The method can be used to quickly apply a string of text to a Node for addition to the DOM.
 
@@ -31,6 +31,6 @@ String.toNode(tag);
 
 ### Parameters
 
-| Parameter | Definition |
+| Parameter | Description |
 | :--------- | :---------- |
 | **tag** | A string which determines the HTML element that the string will be converted into. The value of the string should be the tag name of the element, such as ``P``, ``STRONG``, ``A``, etc.. The String is converted to a ``P`` element by default if left undefined. |
