@@ -4,7 +4,7 @@ The DOM Node methods are used to convert a String into a Node object, with the S
 
 ### DOM Node Methods
 
-| Method | Definition |
+| Method | Description |
 | :----- | :--------- |
 | [cleanId()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-cleanId%28%29-Method) | Cleans a string of text so that it can be used in the id or href attribute of an element. |
 | [toAnchor()](#inprogress) | In development |
