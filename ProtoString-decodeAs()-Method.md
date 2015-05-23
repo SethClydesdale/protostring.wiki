@@ -2,7 +2,7 @@
 
 ### Example
 
-Decoding encoded strings of text with ProtoString.
+Decoding encoded text strings with ProtoString.
 ```javascript
 /*** DECIMAL CONVERSION ***/
 '72 101 108 108 111'.decodeAs('decimal'); // returns 'Hello'
