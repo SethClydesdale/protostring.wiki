@@ -2,7 +2,7 @@
 
 ### Example
 
-Encoding each character in a string of text as its Decimal counterpart.
+Encoding each character in a text string as its Decimal counterpart.
 ```javascript
 'Hello'.toDecimal(); // returns '72 101 108 108 111'
 ```
