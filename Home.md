@@ -12,4 +12,4 @@ You're free to take and use any of the snippets from the source, without everyth
 
 ## How Do I Use ProtoString ?
 
-ProtoString is simple to use as it's an extension of the String Object. You can discover all the methods offered, and examples for each method in the [reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods). You of course need to first install the methods on your website to use them. So, if you haven't done that yet, then make sure to check out the [usage page](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Usage).
+ProtoString is simple to use as it's an extension of the String Object. You can discover all the methods offered, and examples for each method in the [reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods). You of course need to first install the methods on your website to use them. So, if you haven't done that yet  make sure to check out the [installation page](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Installation).
