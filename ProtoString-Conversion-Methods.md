@@ -3,7 +3,7 @@
 The conversion methods allow you to encode the characters in a string as their character code counterpart. A decoding method is also provided, so that you can decode encoded strings of text.
 
 ### Conversion Methods
-| Method | Definition |
+| Method | Description |
 | :---------- | :---------- |
 | [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) | Encodes a string of text as Decimal, Hex, Binary, or HTML entity numbers. |
 | [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) | Decodes a string of text that has been encoded as Decimal, Hex, Binary, or HTML entity numbers. |
@@ -12,7 +12,7 @@ The conversion methods allow you to encode the characters in a string as their c
 ### Dropped Conversion Methods
 The following methods are no longer available in the main ``protostring.js`` file. They are however, still available via the [archive](https://github.com/SethClydesdale/protostring/tree/master/archive), but it's recommended that you use the [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) and [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) methods instead.
 
-| Method | Definition |
+| Method | Description |
 | :---------- | :---------- |
 | [toDecimal()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toDecimal%28%29-Method) | Encodes all characters in a string as their Decimal counterpart. |
 | [fromDecimal()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-fromDecimal%28%29-Method) | Decodes all characters in a string that have been encoded as Decimal. |
