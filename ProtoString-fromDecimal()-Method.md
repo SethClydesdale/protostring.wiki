@@ -2,7 +2,7 @@
 
 ### Example
 
-Decoding a Decimal encoded string of text.
+Decoding a Decimal encoded text string.
 ```javascript
 '72 101 108 108 111'.fromDecimal(); // returns 'Hello'
 ```
