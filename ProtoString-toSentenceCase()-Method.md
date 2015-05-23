@@ -4,15 +4,15 @@
 
 Capitalizing the first letter in every sentence.
 ```javascript
-'sentence one leads two. while sentence two follows one.\n\nsentence three is on its own, on line three.'.toSentenceCase();
+'sentence one leads sentence two. while sentence two follows sentence one.\n\nsentence three is on its own, on line three.'.toSentenceCase();
 
 // With the output being the following string
-`Sentence one leads two. While sentence two follows one.
+`Sentence one leads sentence two. While sentence two follows sentence one.
 
 Sentence three is on its own, on line three.`
 ```
 
-Capitalizing the first letter in every newline.
+Capitalizing the first letter on every newline.
 ```javascript
 'line 1\nline 2\nline 3'.toSentenceCase();
 
