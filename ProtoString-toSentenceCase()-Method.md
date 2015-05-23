@@ -1,6 +1,6 @@
 [<< Back to Case Manipulation Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Case-Manipulation-Methods)
 
-### Demonstration
+### Examples
 
 Capitalizing the first letter in every sentence.
 ```javascript
@@ -22,7 +22,7 @@ Line 2
 Line 3`
 ```
 
-### Definition
+### Description
 
 The ``toSentenceCase`` method is used to capitalize the first letter of every sentence and newline.
 
