@@ -1,3 +1,5 @@
+[<< Back to ProtoString Method Reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods)
+
 The methods here are remakes of existing methods provided natively in modern browsers. They can be used as fillers for bad-apple browsers, or as a complete overwrite if you love how our Polyfillers work. Consult the table below for more information on these methods.
 
 ### Polyfill Methods
