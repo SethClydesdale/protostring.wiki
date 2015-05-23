@@ -17,7 +17,7 @@ Basic example of encoding a string of text with ProtoString.
 '&$♥♦♣'.encodeAs('entity'); // returns '&#38;&#36;&#9829;&#9830;&#9827;'
 ```
 
-### Definition
+### Description
 
 The encodeAs() method is used to encode all the characters in a string as one of the following types.
 - Decimal
@@ -33,6 +33,6 @@ String.encodeAs(type);
 
 ### Parameters
 
-| Parameter | Definition |
+| Parameter | Description |
 | :--------- | :---------- |
 | **type** | A string value which determines the encoding method. Possible values are : *decimal*, *hex*, *binary*, and *entity*. Defaults to decimal conversion if left undefined. |
