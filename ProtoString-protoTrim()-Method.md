@@ -2,7 +2,7 @@
 
 ### Example
 
-Trimming a string of whitespace on both sides, as well as a specific one when specified.
+Trimming a string of whitespace on both sides, as well as a specific side when specified.
 ```javascript
 var str = '    Hello world !    ';
 
@@ -18,7 +18,7 @@ str.protoTrim('right'); // returns '    Hello world !'
 
 ### Description
 
-The ``protoTrim`` method can be used as a polyfiller for the native ``trim``, ``trimLeft``, and ``trimRight`` methods. It's used to trim white space on a specific side, or both sides of a string.
+The ``protoTrim`` method can be used as a polyfiller for the native ``trim``, ``trimLeft``, and ``trimRight`` methods. It's used to trim whitespace on a specific side, or both sides of a string.
 
 ### Syntax
 
