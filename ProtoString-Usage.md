@@ -19,4 +19,4 @@ https://github.com/SethClydesdale/protostring/blob/master/protostring.min.js). O
 
 ## Once Installed
 
-Once ProtoString is installed, you can use any of the methods on your website. Simply create a string object or define a string literal, then you can execute any of the ProtoString methods on it. For more information, check out all the methods offered on the [ProtoString Methods](#inprogress) reference.
+Once ProtoString is installed, you can use any of the methods on your website. Simply create a string object or define a string literal, then you can execute any of the ProtoString methods on it. For more information, check out all the methods offered on the [ProtoString Methods Reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods).
