@@ -4,7 +4,7 @@ The case manipulation methods are used for manipulating the case of characters i
 
 ### Case Manipulation Methods
 
-| Method | Definition |
+| Method | Description |
 | :----- | :--------- |
 | [capitalize()](#inprogress) | In development |
 | [toCamelCase()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toCamelCase%28%29-Method) | Capitalizes each word in a string, except for the first, and removes whitespace. |
