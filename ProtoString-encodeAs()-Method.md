@@ -1,8 +1,8 @@
 [<< Back to Conversion Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Conversion-Methods)
 
-### Demonstration
+### Example
 
-Basic example of encoding a string of text with ProtoString.
+Encoding a string of text as four different types with ProtoString.
 ```javascript
 /*** DECIMAL CONVERSION ***/
 'Hello'.encodeAs('decimal'); // returns '72 101 108 108 111'
