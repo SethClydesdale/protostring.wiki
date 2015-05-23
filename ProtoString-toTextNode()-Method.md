@@ -2,14 +2,14 @@
 
 ### Example
 
-Converting a string of text into a text node, and appending it to the body.
+Converting a text string into a text node, and appending it to the body.
 ```javascript
 document.body.appendChild('A simple text node !'.toTextNode());
 ```
 
 ### Description
 
-The ``toTextNode`` method converts a string of text into a text node with ``document.createTextNode``. This node can then be appended to any element in the HTML DOM.
+The ``toTextNode`` method converts a text string into a text node with ``document.createTextNode``. This node can then be appended to any element in the HTML DOM.
 
 ### Syntax
 
