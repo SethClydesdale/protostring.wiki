@@ -1,1 +1,1 @@
-[Home](https://github.com/SethClydesdale/protostring/wiki) • [ProtoString](https://github.com/SethClydesdale/protostring) • Created by [Seth Clydesdale](https://twitter.com/sethc1995)
+[Home](https://github.com/SethClydesdale/protostring/wiki) • [Installation](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Usage) • [Method Reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods) • [ProtoString](https://github.com/SethClydesdale/protostring) • Created by [Seth Clydesdale](https://twitter.com/sethc1995)
