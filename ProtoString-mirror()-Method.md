@@ -16,7 +16,7 @@ Mirroring a smile reveals a frown, and mirroring a frown reveals a smile.
 
 ### Description
 
-Mirrors a text string so that it displays backwards. You can use the method again on a mirrored string, to unmirror the text, so that it's readable to non-backwards-reading-humans.
+Mirrors a text string so that it displays backwards. You can use the method again on a mirrored string to unmirror the text, so that it's readable to non-backwards-reading-humans.
 
 ### Syntax
 
