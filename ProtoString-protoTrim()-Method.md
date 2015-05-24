@@ -30,4 +30,4 @@ String.protoTrim(param);
 
 | Parameter | Description |
 | :--------- | :---------- |
-| **param** | A string which determines the side of the string to be trimmed. Possible values are ``left`` and ``right``. Trims both sides of the string if left undefined. |
+| **param** | A string which determines the side of the string to be trimmed. Possible values are ``left``, ``right``, and ``both``. Defaults to ``both`` if left undefined. |
