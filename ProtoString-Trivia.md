@@ -1,4 +1,4 @@
-Interesting facts about ProtoString, such as how it started and where the name came from.
+Fun facts about ProtoString, such as how it started and where the name came from.
 
 ## How it came to be
 
