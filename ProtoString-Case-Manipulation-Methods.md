@@ -6,7 +6,7 @@ The case manipulation methods are used for manipulating the case of characters i
 
 | Method | Description |
 | :----- | :--------- |
-| [capitalize()](#inprogress) | In development |
+| [capitalize()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-capitalize%28%29-Method) | Capitalizes the first character of a string and lowercases the rest. |
 | [toCamelCase()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toCamelCase%28%29-Method) | Capitalizes each word in a string, except for the first, and removes whitespace. |
 | [toSentenceCase()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toSentenceCase%28%29-Method) | Capitalizes the first letter of every sentence and newline. |
 | [toTitleCase()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toTitleCase%28%29-Method) | Capitalizes all the words of a string, except subsets, so that it can be used as a title.  |
