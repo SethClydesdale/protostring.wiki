@@ -19,7 +19,7 @@ Here's some more examples, including case-sensitivity
 
 ### Description
 
-The ``distance`` method is used to calculate the [Levenshtein distance](http://en.wikipedia.org/wiki/Levenshtein_distance) between two strings. It calculates how many edits it takes to turn one string into the other, for example, it takes one edit to turn **P**at into **C**at. If the strings are equal, ``0`` is always returned.
+The ``distance`` method is used to calculate the [Levenshtein distance](http://en.wikipedia.org/wiki/Levenshtein_distance) between two strings. It calculates how many edits, insertions, or deletions it takes to turn one string into the other, for example, it takes one edit to turn **P**at into **C**at. If the strings are equal, ``0`` is always returned.
 
 ### Syntax
 
