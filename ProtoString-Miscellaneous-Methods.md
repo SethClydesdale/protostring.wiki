@@ -7,6 +7,6 @@ The methods provided here do useful and unusual jobs. Anything that doesn't belo
 | Method | Description |
 | :----- | :--------- |
 | [charRange()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-charRange%28%29-Method) | Produces a range of characters specified between a start and end point. |
-| [distance()](#inprogress) | In development |
+| [distance()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-distance%28%29-Method) | Calculates the Levenshtein distance between two strings. |
 | [indent()](#inprogress) | In development |
 | [mirror()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-mirror%28%29-Method) | Mirrors a text string so that it displays backwards and vice versa. |
