@@ -31,5 +31,5 @@ String.distance(str, i);
 
 | Parameter | Description |
 | :--------- | :---------- |
-| **str** | A string that you want to calculate the distance against. Defaults to the string the method was executed on if left undefined. |
+| **str** | A string that you want to calculate the Levenshtein distance between. Defaults to the string this method was executed on if left undefined. |
 | **i** | A boolean value specifying that you want to execute a case-insensitive calculation. Defaults to case-sensitive if left undefined. |
