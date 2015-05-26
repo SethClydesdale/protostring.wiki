@@ -14,7 +14,7 @@ Repeating a string with a custom separator.
 
 ### Description
 
-The ``protoRepeat`` method can be used as a pollyfiller for the native ``repeat`` method. It repeats the string a defined number of times, and if specified, a text string may be passed along to serve as a separator between the repeated texts. An error will be thrown If the repeat count is equal to ``Infinity``, or the repeated string length is greater than ``1 << 28``.
+The ``protoRepeat`` method can be used as a polyfiller for the native ``repeat`` method. It repeats the string a defined number of times, and if specified, a text string may be passed along to serve as a separator between the repeated texts. An error will be thrown If the repeat count is equal to ``Infinity``, or the repeated string length is greater than ``1 << 28``.
 
 ### Syntax
 
