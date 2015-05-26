@@ -10,6 +10,7 @@ Repeating a string 6 times.
 Repeating a string with a custom separator.
 ```javascript
 'Ho'.protoRepeat(3, '-'); // returns 'Ho-Ho-Ho'
+'coffee'.protoRepeat(3, ' '); // returns 'coffee coffee coffee'
 ```
 
 ### Description
