@@ -6,5 +6,5 @@ The methods here are remakes of existing methods provided natively in modern bro
 
 | Method | Description |
 | :----- | :--------- |
-| [protoRepeat()](#inprogress) | In development |
+| [protoRepeat()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-protoRepeat%28%29-Method) | Repeats a string the defined number of times. |
 | [protoTrim()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-protoTrim%28%29-Method) | Trims whitespace from both sides of a string, or a specific side if specified. |
