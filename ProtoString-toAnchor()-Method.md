@@ -14,7 +14,7 @@ Specifying the return type and custom identifier.
 
 ### Description
 
-The ``toAnchor`` method converts a text string into an anchor point. The data returned by default is a DOM Node, however if specified, a String can be returned instead. The String this method was executed one acts as both the ID and Hash if no custom ID is specified.
+The ``toAnchor`` method converts a text string into an anchor point. The data returned by default is a DOM Node, however if specified, a String can be returned instead. The String this method was executed on acts as both the ID and Hash if no custom ID is specified.
 
 - This method makes use of [cleanId()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-cleanId%28%29-Method), to convert text into a valid identifier, only if an ID is not specified.
 - This method can also be considered a sort of polyfiller for the native ``anchor`` method.
