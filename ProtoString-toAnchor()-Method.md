@@ -30,4 +30,4 @@ String.toAnchor(type, id);
 | Parameter | Description |
 | :--------- | :---------- |
 | **type** | A string specifying the data type to be returned. Possible values are ``node`` and ``string``. Defaults to ``node`` if left undefined. |
-| **id** | A string specifying a custom identifier for the anchor. Defaults to the string this method was executed on if left undefined. |
+| **id** | A string specifying a custom identifier for the anchor. Defaults to using the string this method was executed on if left undefined. |
