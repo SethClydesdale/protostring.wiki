@@ -1,6 +1,6 @@
 [<< Back to Case Manipulation Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Case-Manipulation-Methods)
 
-### Example
+### Examples
 
 Changing a string to Lower Camel Case.
 ```javascript
