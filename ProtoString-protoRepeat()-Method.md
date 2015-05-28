@@ -1,6 +1,6 @@
 [<< Back to Polyfill Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Polyfill-Methods)
 
-### Example
+### Examples
 
 Repeating a string 6 times.
 ```javascript
