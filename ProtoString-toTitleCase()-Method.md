@@ -1,13 +1,16 @@
 [<< Back to Case Manipulation Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Case-Manipulation-Methods)
 
-### Example
+### Examples
 
 Converting movie and book names into title case.
 ```javascript
 'the wizard of oz'.toTitleCase(); // returns 'The Wizard of Oz'
 'war of the worlds'.toTitleCase(); // returns 'War of the Worlds'
+```
 
-/*** Using the ignore parameter ***/
+Using the ignore parameter to change the casing method to Start Case.
+```javascript
+'the wizard of oz'.toTitleCase(true); // returns 'The Wizard Of Oz'
 'war of the worlds'.toTitleCase(true); // returns 'War Of The Worlds'
 ```
 
