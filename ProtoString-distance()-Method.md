@@ -1,6 +1,6 @@
 [<< Back to Miscellaneous Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Miscellaneous-Methods)
 
-### Example
+### Examples
 
 The following example returns 3, because it takes 3 edits to turn "Kitten" into "Sitting."
 ```javascript
