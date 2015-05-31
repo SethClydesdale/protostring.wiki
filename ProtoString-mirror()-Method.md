@@ -1,4 +1,4 @@
-[<< Back to Miscellaneous Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Miscellaneous-Methods)
+[<< Back to Position Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Position-Methods)
 
 ### Examples
 
