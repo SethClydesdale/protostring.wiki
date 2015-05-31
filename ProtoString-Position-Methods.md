@@ -1,0 +1,11 @@
+[<< Back to ProtoString Method Reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods)
+
+The position methods allow you to manipulate the position of characters in a string, such as reversing the characters so the string displays backwards. For more information, consult the table below.
+
+### Position Methods
+
+| Method | Description |
+| :----- | :--------- |
+| [mirror()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-mirror%28%29-Method) | Mirrors a text string so that it displays backwards and vice versa. |
+| [shuffle()](#inprogress) | In development |
+| [unshuffle()](#inprogress) | In development |
