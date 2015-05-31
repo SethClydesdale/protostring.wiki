@@ -1,6 +1,6 @@
 [<< Back to ProtoString Method Reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods)
 
-The conversion methods allow you to convert characters into other characters, data types, or encode the characters in a string as their character code counterpart. A decoding method is also provided, so that you can decode encoded text strings.
+The conversion methods allow you to convert strings into other characters, data types, or encode the characters in a string as their character code counterpart. A decoding method is also provided, so that you can decode encoded text strings.
 
 ### Conversion Methods
 | Method | Description |
