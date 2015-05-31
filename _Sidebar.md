@@ -3,9 +3,9 @@
 - [Trivia](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Trivia)
 
 #### [ProtoString Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods)
-- [Conversion](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Conversion-Methods)
 - [Case Manipulation](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Case-Manipulation-Methods)
+- [Conversion](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Conversion-Methods)
 - [DOM Nodes](https://github.com/SethClydesdale/protostring/wiki/ProtoString-DOM-Node-Methods)
 - [Miscellaneous](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Miscellaneous-Methods)
 - [Polyfill](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Polyfill-Methods)
-- [Position](#inprogress)
+- [Position](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Position-Methods)
