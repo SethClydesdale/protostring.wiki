@@ -16,7 +16,7 @@ Passing a number as the parameter will shuffle the string ***n*** times.
 
 ### Description
 
-The ``shuffle`` method shuffles the characters of a string, rendering it unreadable. A shuffled string can then be unshuffled with the [unshuffle()](#inprogress) method, or by continually shuffling a string's characters.
+The ``shuffle`` method shuffles the characters of a string, rendering it unreadable. A shuffled string can then be unshuffled with the [unshuffle()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-unshuffle%28%29-Method) method, or by continually shuffling a string's characters.
 
 ### Syntax
 
