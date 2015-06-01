@@ -1,6 +1,6 @@
 [<< Back to ProtoString Method Reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods)
 
-The case manipulation methods are used for manipulating the case of characters in a string. They have a similar function to the native ``toUpperCase`` and ``toLowerCase`` methods. Consult the table below for more information on the case manipulation methods available in ProtoString.
+The case manipulation methods are used for manipulating the case of characters in a string. They have a similar function to the native [toUpperCase()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toUpperCase) and [toLowerCase()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toLowerCase) methods. Consult the table below for more information on the case manipulation methods available in ProtoString.
 
 ### Case Manipulation Methods
 
