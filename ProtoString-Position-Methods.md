@@ -8,5 +8,5 @@ The position methods allow you to manipulate the position of characters in a str
 | :----- | :--------- |
 | [mirror()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-mirror%28%29-Method) | Mirrors a text string so that it displays backwards and vice versa. |
 | [shuffle()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-shuffle%28%29-Method) | Shuffles the characters of a string. |
-| [unshuffle()](#inprogress) | In development |
+| [unshuffle()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-unshuffle%28%29-Method) | Unshuffles the characters of a shuffled string. |
 | [skip()](#inprogress) | In development |
