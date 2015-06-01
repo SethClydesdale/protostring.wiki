@@ -11,4 +11,6 @@ The methods provided here do useful and unusual jobs. Anything that doesn't belo
 | [distance()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-distance%28%29-Method) | Calculates the Levenshtein distance between two strings. |
 | [enumerateLines()](#inprogress) | In development |
 | [indent()](#inprogress) | In development |
+| [pad()](#inprogress) | In development |
+| [wordCount()](#inprogress) | In development |
 | [wrap()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-wrap%28%29-Method) | Wraps text around a text string. |
