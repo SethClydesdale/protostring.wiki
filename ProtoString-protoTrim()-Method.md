@@ -18,7 +18,7 @@ str.protoTrim('right'); // returns '    Hello world !'
 
 ### Description
 
-The ``protoTrim`` method can be used as a polyfiller for the native ``trim``, ``trimLeft``, and ``trimRight`` methods. It's used to trim whitespace on a specific side, or both sides of a string.
+The ``protoTrim`` method can be used as a polyfiller for the native [trim()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim), [trimLeft()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/TrimLeft), and [trimRight()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/TrimRight) methods. It's used to trim whitespace on a specific side, or both sides of a string.
 
 ### Syntax
 
