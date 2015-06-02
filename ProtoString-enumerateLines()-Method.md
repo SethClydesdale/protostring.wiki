@@ -4,22 +4,22 @@
  
 Numbering each newline.
 ```javascript
-'line 1\nline 2\nline 3'.enumerateLines();
+'Coffee\nCream\nSugar'.enumerateLines();
 
 // returns the following string
-`1. line 1
-2. line 2
-3. line 3`
+`1. Coffee
+2. Cream
+3. Sugar`
 ```
 
 Passing ``true`` as the parameter will start the listing at 0.
 ```javascript
-'line 1\nline 2\nline 3'.enumerateLines(true);
+'Coffee\nCream\nSugar'.enumerateLines(true);
 
 // returns the following string
-`0. line 1
-1. line 2
-2. line 3`
+`0. Coffee
+1. Cream
+2. Sugar`
 ```
 
 ### Description
