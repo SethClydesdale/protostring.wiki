@@ -8,4 +8,4 @@ The methods here are remakes of existing methods provided natively in modern bro
 | :----- | :--------- |
 | [protoRepeat()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-protoRepeat%28%29-Method) | Repeats a string the defined number of times. |
 | [protoTrim()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-protoTrim%28%29-Method) | Trims whitespace from both sides of a string, or a specific side if specified. |
-| [template()](#inprogress) | In development |
+| [template()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-template%28%29-Method) | Provides *similar* functionality to the ES6 template strings. |
