@@ -25,4 +25,4 @@ String.template(data);
 
 | Parameter | Description |
 | :--------- | :---------- |
-| **data** | An Object which contains the variable data for the string. |
+| **data** | An Object which contains the variable data for the string. Object keys should be spelt the same as your string variables. |
