@@ -4,23 +4,23 @@
  
 Checking the entire string to see if it contains "String"
 ```javascript
-'ProtoString'.contains('String'); // returns true
+'ProtoString'.containsString('String'); // returns true
 ```
 
 Passing ``true`` as the second parameter performs a case-insensitive search.
 ```javascript
-'ProtoString'.contains('string'); // returns false
+'ProtoString'.containsString('string'); // returns false
 
-'ProtoString'.contains('string', true); // returns true
+'ProtoString'.containsString('string', true); // returns true
 ```
 
 Passing "start" as the third parameter performs a search at the start of the string, whereas passing "end" searches the end of the string.
 ```javascript
-'ProtoString'.contains('String', false, 'end'); // returns true
+'ProtoString'.containsString('String', false, 'end'); // returns true
 
-'ProtoString'.contains('String', false, 'start'); // returns false
+'ProtoString'.containsString('String', false, 'start'); // returns false
 
-'ProtoString'.contains('Proto', false, 'start'); // returns true
+'ProtoString'.containsString('Proto', false, 'start'); // returns true
 ```
 
 ### Description
@@ -30,7 +30,7 @@ The ``contains`` method searches a string for a certain substring. It returns tr
 ### Syntax
 
 ```javascript
-String.contains(str, i, at);
+String.containsString(str, i, at);
 ```
  
 ### Parameters
