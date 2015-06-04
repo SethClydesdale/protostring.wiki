@@ -1,17 +1,20 @@
 [<< Back to Miscellaneous Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Miscellaneous-Methods)
 
-### Example
+### Examples
  
-Creating a range of characters with three different data types.
+Leaving the second parameter undefined will return the range as a string.
 ```javascript
-/*** String based range ***/
-var alphabet = String.charRange('A', 'Z'); // returns the alphabet 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+String.charRange('A', 'Z'); // returns the alphabet 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+```
 
-/*** Array based range ***/
-var charArray = String.charRange('0', '9', 'array'); // returns [0,1,2,3,4,5,6,7
+Passing "array" as the second parameter returns the range as an array.
+```javascript
+String.charRange('0', '9', 'array'); // returns [0,1,2,3,4,5,6,7,8,9]
+```
 
-/*** Object based range ***/
-var charObject = String.charRange('A', 'C', 'object'); // returns {u65:'A',u66:'B',u67:'C'}
+Passing "object" returns the range as an object. The characters in the object can be accessed via their character code.
+```javascript
+String.charRange('A', 'C', 'object'); // returns {u65:'A',u66:'B',u67:'C'}
 ```
 
 ### Description
