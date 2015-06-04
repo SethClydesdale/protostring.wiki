@@ -7,7 +7,7 @@ The methods provided here do useful and unusual jobs. Anything that doesn't belo
 | Method | Description |
 | :----- | :--------- |
 | [charRange()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-charRange%28%29-Method) | Produces a range of characters specified between a start and end point. |
-| [contains()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-contains%28%29-Method) | Checks whether or not a string contains a certain substring. |
+| [containsString()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-containsString%28%29-Method) | Checks whether or not a string contains a certain substring. |
 | [distance()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-distance%28%29-Method) | Calculates the Levenshtein distance between two strings. |
 | [enumerateLines()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-enumerateLines%28%29-Method) | Places a number at the beginning of each newline. |
 | [escapeRegExp()](#inprogress) | In development |
