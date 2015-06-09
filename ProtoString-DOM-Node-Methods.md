@@ -6,7 +6,7 @@ The DOM Node methods are used to convert a String into a Node object, with the S
 
 | Method | Description |
 | :----- | :--------- |
-| [cleanHTML()](#inprogress) | In development |
+| [cleanHTML()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-cleanHTML%28%29-Method) | Cleans HTML tags and entities from a string. |
 | [cleanId()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-cleanId%28%29-Method) | Cleans a text string so that it can be used in the id or href attribute of an element. |
 | [newlineToBreak()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-newlineToBreak%28%29-Method) | Converts newline characters into break tags. |
 | [toAnchor()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toAnchor%28%29-Method) | Converts a text string into an anchor point. |
