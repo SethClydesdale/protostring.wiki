@@ -11,7 +11,7 @@ The methods provided here do useful and unusual jobs. Anything that doesn't belo
 | [distance()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-distance%28%29-Method) | Calculates the Levenshtein distance between two strings. |
 | [enumerateLines()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-enumerateLines%28%29-Method) | Places a number at the beginning of each newline. |
 | [escapeRegExp()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-escapeRegExp-Method) | Escapes special regular expression characters. |
-| [indent()](#inprogress) | In development |
+| [indent()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Miscellaneous-Methods) | Indents each newline with a tab or a specified character. |
 | [pad()](#inprogress) | In development |
 | [wordCount()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-wordCount%28%29-Method) | Returns the total number of words in a string. |
 | [wordWrap()](#inprogress) | In development |
