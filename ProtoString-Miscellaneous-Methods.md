@@ -12,7 +12,7 @@ The methods provided here do useful and unusual jobs. Anything that doesn't belo
 | [enumerateLines()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-enumerateLines%28%29-Method) | Places a number at the beginning of each newline. |
 | [escapeRegExp()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-escapeRegExp-Method) | Escapes special regular expression characters. |
 | [indent()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-indent%28%29-Method) | Indents each newline with a tab or a specified character. |
-| [pad()](#inprogress) | In development |
+| [pad()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-pad%28%29-Method) | Pads a the side(s) of a string with whitespace or a specified character. |
 | [wordCount()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-wordCount%28%29-Method) | Returns the total number of words in a string. |
 | [wordWrap()](#inprogress) | In development |
 | [wrap()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-wrap%28%29-Method) | Wraps text around a text string. |
