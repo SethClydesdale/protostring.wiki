@@ -15,4 +15,4 @@ This page list the people who were involved in the ProtoString project. As well 
 
 - [PHP](https://php.net/ref.strings) and [Python](https://docs.python.org/2/library/string.html) - For the idea of a few methods
 
-- and to everyone else who contributed to this project
+- and to anyone else who contributed to this project that may not be listed
