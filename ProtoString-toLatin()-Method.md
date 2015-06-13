@@ -4,7 +4,7 @@
 
 Converting a string to basic latin.
 ```javascript
-'Créme à l\'Orange'.toLatin(); // returns 'Creme a l'Orange'
+'Crème à l\'Orange'.toLatin(); // returns 'Creme a l'Orange'
 
 'Bonne journée et à bientôt !'.toLatin(); // returns 'Bonne journee et a bientot !'
 ```
