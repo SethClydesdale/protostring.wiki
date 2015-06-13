@@ -1,8 +1,8 @@
 #### [ProtoString Main](https://github.com/SethClydesdale/protostring/wiki)
 - [Installation](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Installation)
-- [Trivia](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Trivia)
 - [Contact](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Contact)
 - [Credits](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Credits)
+- [Trivia](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Trivia)
 
 #### [ProtoString Methods](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods)
 - [Case Manipulation](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Case-Manipulation-Methods)
