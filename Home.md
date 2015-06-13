@@ -6,10 +6,14 @@ ProtoString is a small project started for practice by [Seth Clydesdale](https:/
 
 ## Why ProtoString ?
 
-ProtoString is a library of methods for the String object, so if you need to manipulate strings, but can't find a native method that does what you need, ProtoString can hook you up ! Note however, that the project is still in the early stages of development, adding new methods and updating existing ones almost daily. So, things will be constantly changing over time, with new additions and updates.
+ProtoString is a library of methods for the String object, so if you need to manipulate strings, but can't find a native method that does what you need, ProtoString can hook you up ! All methods are a prototype extension of the String object, offering you polyfillers, conversion, and other juicy methods !
 
-You're free to take and use any of the snippets from the source, without everything else. If you really like the methods offered by ProtoString, you're free to use the [minifed](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.min.js) or [development](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.js) version on your website !
+You're free to take and use any of the snippets from the source, without everything else if that's what you want. If you really like the methods offered by ProtoString, you're free to use the [minifed](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.min.js) or [development](https://raw.githubusercontent.com/SethClydesdale/protostring/master/protostring.js) version on your website !
 
 ## How Do I Use ProtoString ?
 
 ProtoString is simple to use as it's an extension of the String Object. You can discover all the methods offered, and examples for each method in the [reference](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Methods). You of course need to first install the methods on your website to use them. So, if you haven't done that yet  make sure to check out the [installation page](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Installation).
+
+## Feedback
+
+Like many things on the internet, this project is not perfect! If you feel something needs to be improved or just want to make a suggestion, feel free to [fork the project](https://github.com/SethClydesdale/protostring/fork) and propose changes, or [contact us](https://github.com/SethClydesdale/protostring/wiki/ProtoString-Contact). User feedback is extremely important to this project; every opinion and point will be taken into account to help improve it!
