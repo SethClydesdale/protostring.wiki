@@ -8,7 +8,7 @@ The conversion methods allow you to convert strings into other characters, data 
 | [encodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-encodeAs%28%29-Method) | Encodes a text string as Decimal, Hex, Binary, or HTML entity numbers. |
 | [decodeAs()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-decodeAs%28%29-Method) | Decodes a text string that has been encoded as Decimal, Hex, Binary, or HTML entity numbers. |
 | [toEnclosed()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toEnclosed%28%29-Method) | Converts Alphanumeric characters into Enclosed Alphanumeric characters. |
-| [toLatin()](#inprogress) | In development |
+| [toLatin()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toLatin%28%29-Method) | Converts accented and some special characters to basic Latin. |
 | [toObject()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-toObject%28%29-Method) | Converts a string literal into an object. |
 
 
