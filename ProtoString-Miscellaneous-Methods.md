@@ -14,5 +14,5 @@ The methods provided here do useful and unusual jobs. Anything that doesn't belo
 | [indent()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-indent%28%29-Method) | Indents each newline with a tab or a specified character. |
 | [pad()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-pad%28%29-Method) | Pads the side(s) of a string with whitespace or a specified character. |
 | [wordCount()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-wordCount%28%29-Method) | Returns the total number of words in a string. |
-| [wordWrap()](#inprogress) | In development |
+| [wordWrap()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-wordWrap%28%29-Method) | Wraps words to a newline once the specified line width has been reached. |
 | [wrap()](https://github.com/SethClydesdale/protostring/wiki/ProtoString-wrap%28%29-Method) | Wraps text around a text string. |
