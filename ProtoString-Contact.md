@@ -5,9 +5,3 @@ This page offers you a few ways to contact the managers of the ProtoString proje
 | Manager |  Contact Information |
 | :------- | :-------------------- |
 | [Seth Clydesdale](https://github.com/SethClydesdale) | [Twitter](https://twitter.com/SethC1995) |
-
-### General
-
-If you prefer sending an e-mail, you can find the general mailing address for the ProtoString project below.
-
-protostring@gmx.com
